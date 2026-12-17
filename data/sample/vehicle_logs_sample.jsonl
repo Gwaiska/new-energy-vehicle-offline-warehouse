@@ -1,0 +1,5 @@
+{"vehicle_id":"EV001","event_time":"2026-05-01 08:10:00","trip_id":"T001","trip_mileage_km":32.5,"energy_consumed_kwh":5.2,"soc":76}
+{"vehicle_id":"EV001","event_time":"2026-05-01 18:20:00","trip_id":"T002","trip_mileage_km":28.0,"energy_consumed_kwh":4.6,"soc":61}
+{"vehicle_id":"EV002","event_time":"2026-05-01 09:05:00","trip_id":"T003","trip_mileage_km":45.2,"energy_consumed_kwh":8.1,"soc":54}
+{"vehicle_id":"EV002","event_time":"2026-05-01 21:40:00","trip_id":"T004","trip_mileage_km":-3.0,"energy_consumed_kwh":0.5,"soc":50}
+{"vehicle_id":"EV003","event_time":"2026-05-02 07:30:00","trip_id":"T005","trip_mileage_km":60.0,"energy_consumed_kwh":9.0,"soc":82}
